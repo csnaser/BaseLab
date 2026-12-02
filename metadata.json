@@ -1,0 +1,6 @@
+{
+  "name": "BaseLab",
+  "description": "Interactive encoding playground exploring Base64 and Base32 cryptography transformations, bit grouping, and image reconstruction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

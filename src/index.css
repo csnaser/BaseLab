@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-dark: #080B12;
+    --cyan-accent: #35D9F5;
+    --blue-accent: #397BFF;
+    --violet-accent: #9B7BFF;
+  }
+
+  body {
+    background-color: #080B12;
+    color: #F1F5F9;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom Typography Helpers */
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.font-display {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+}
+
+/* Crisp cryptographic lab grid background */
+.lab-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(53, 217, 245, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(53, 217, 245, 0.08) 1px, transparent 1px),
+    linear-gradient(to right, rgba(57, 123, 255, 0.13) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(57, 123, 255, 0.13) 1px, transparent 1px);
+  background-size: 44px 44px, 44px 44px, 176px 176px, 176px 176px;
+}
+
+.lab-glow-cyan {
+  box-shadow: 0 0 25px -5px rgba(53, 217, 245, 0.25);
+}
+
+.lab-glow-blue {
+  box-shadow: 0 0 25px -5px rgba(57, 123, 255, 0.25);
+}
+
+.lab-glow-violet {
+  box-shadow: 0 0 25px -5px rgba(155, 123, 255, 0.25);
+}
+
+/* Custom scrollbars for technical code blocks */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.6);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(53, 217, 245, 0.25);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(53, 217, 245, 0.5);
+}
